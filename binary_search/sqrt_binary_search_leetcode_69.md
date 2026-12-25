@@ -40,6 +40,21 @@ public:
     }
 };
 ```
+
+### Dry Run
+
+**Input:** `x = 10`
+
+| low | high | mid | mid² | Action |
+|---:|---:|---:|---:|---|
+| 1 | 10 | 5 | 25 | Search left |
+| 1 | 4 | 2 | 4 | ans = 2, search right |
+| 3 | 4 | 3 | 9 | ans = 3, search right |
+| 4 | 4 | 4 | 16 | Search left |
+
+**Output:** `3`
+
+
 ### Important Edge Cases
 - `x = 0` → return `0`.
 - `x = 1` → return `1`.
@@ -55,6 +70,3 @@ public:
 2. Use `1LL * mid * mid` to prevent integer overflow.
 3. Maintain `ans` to store the best valid answer found so far.
 4. For floor square root, find the largest `mid` satisfying `mid * mid <= x`.
-
-
-
